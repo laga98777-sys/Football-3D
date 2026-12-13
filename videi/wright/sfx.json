@@ -1,0 +1,7 @@
+[
+ {"sfx": "whoosh1.wav", "recenica": 5, "vol": 0.35},
+ {"sfx": "swish1.wav", "recenica": 11, "vol": 0.4},
+ {"sfx": "whoosh_low.wav", "recenica": 12, "vol": 0.45},
+ {"sfx": "whoosh1.wav", "recenica": 16, "vol": 0.35},
+ {"sfx": "swish1.wav", "recenica": 20, "vol": 0.4}
+]

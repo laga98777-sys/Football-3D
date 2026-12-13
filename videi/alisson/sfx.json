@@ -1,0 +1,12 @@
+[
+ {"sfx": "whoosh1.wav", "recenica": 3, "vol": 0.34},
+ {"sfx": "whoosh_low.wav", "recenica": 4, "vol": 0.38},
+ {"sfx": "swish1.wav", "recenica": 8, "vol": 0.34},
+ {"sfx": "whoosh1.wav", "recenica": 12, "vol": 0.35},
+ {"sfx": "whoosh_low.wav", "recenica": 15, "vol": 0.40},
+ {"sfx": "swish1.wav", "recenica": 20, "vol": 0.36},
+ {"sfx": "whoosh1.wav", "t": 47.42, "vol": 0.35},
+ {"sfx": "whoosh_low.wav", "t": 49.20, "vol": 0.42},
+ {"sfx": "swish1.wav", "t": 53.36, "vol": 0.34},
+ {"sfx": "whoosh_low.wav", "t": 60.28, "vol": 0.38}
+]
