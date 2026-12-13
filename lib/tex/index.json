@@ -1,0 +1,182 @@
+{
+ "concrete_floor": {
+  "source": "polyhaven",
+  "id": "concrete_floor_worn_001",
+  "tile": 2.0,
+  "maps": {
+   "color": "polyhaven\\concrete_floor_worn_001\\concrete_floor_worn_001_diff_4k.jpg",
+   "normal": "polyhaven\\concrete_floor_worn_001\\concrete_floor_worn_001_nor_gl_4k.jpg",
+   "rough": "polyhaven\\concrete_floor_worn_001\\concrete_floor_worn_001_rough_4k.jpg",
+   "ao": "polyhaven\\concrete_floor_worn_001\\concrete_floor_worn_001_ao_4k.jpg"
+  },
+  "name": "Concrete Floor Worn 001"
+ },
+ "plaster_wall": {
+  "source": "polyhaven",
+  "id": "beige_wall_001",
+  "tile": 2.0,
+  "maps": {
+   "color": "polyhaven\\beige_wall_001\\beige_wall_001_diff_4k.jpg",
+   "normal": "polyhaven\\beige_wall_001\\beige_wall_001_nor_gl_4k.jpg",
+   "rough": "polyhaven\\beige_wall_001\\beige_wall_001_rough_4k.jpg",
+   "ao": "polyhaven\\beige_wall_001\\beige_wall_001_ao_4k.jpg"
+  },
+  "name": "Beige Wall 001"
+ },
+ "brick_wall": {
+  "source": "polyhaven",
+  "id": "red_brick",
+  "tile": 2.0,
+  "maps": {
+   "color": "polyhaven\\red_brick\\red_brick_diff_4k.jpg",
+   "normal": "polyhaven\\red_brick\\red_brick_nor_gl_4k.jpg",
+   "rough": "polyhaven\\red_brick\\red_brick_rough_4k.jpg",
+   "ao": "polyhaven\\red_brick\\red_brick_ao_4k.jpg"
+  },
+  "name": "Red Brick"
+ },
+ "wood_floor": {
+  "source": "polyhaven",
+  "id": "laminate_floor_02",
+  "tile": 2.0,
+  "maps": {
+   "color": "polyhaven\\laminate_floor_02\\laminate_floor_02_diff_4k.jpg",
+   "normal": "polyhaven\\laminate_floor_02\\laminate_floor_02_nor_gl_4k.jpg",
+   "rough": "polyhaven\\laminate_floor_02\\laminate_floor_02_rough_4k.jpg",
+   "ao": "polyhaven\\laminate_floor_02\\laminate_floor_02_ao_4k.jpg"
+  },
+  "name": "Laminate Floor 02"
+ },
+ "asphalt": {
+  "source": "polyhaven",
+  "id": "asphalt_02",
+  "tile": 3.0,
+  "maps": {
+   "color": "polyhaven\\asphalt_02\\asphalt_02_diff_4k.jpg",
+   "normal": "polyhaven\\asphalt_02\\asphalt_02_nor_gl_4k.jpg",
+   "rough": "polyhaven\\asphalt_02\\asphalt_02_rough_4k.jpg",
+   "ao": "polyhaven\\asphalt_02\\asphalt_02_ao_4k.jpg"
+  },
+  "name": "Asphalt 02"
+ },
+ "tiles_white": {
+  "source": "polyhaven",
+  "id": "marble_01",
+  "tile": 1.0,
+  "maps": {
+   "color": "polyhaven\\marble_01\\marble_01_diff_4k.jpg",
+   "normal": "polyhaven\\marble_01\\marble_01_nor_gl_4k.jpg",
+   "rough": "polyhaven\\marble_01\\marble_01_rough_4k.jpg",
+   "ao": "polyhaven\\marble_01\\marble_01_ao_4k.jpg"
+  },
+  "name": "Marble 01"
+ },
+ "stone_paving": {
+  "source": "polyhaven",
+  "id": "rock_tile_floor",
+  "tile": 2.0,
+  "maps": {
+   "color": "polyhaven\\rock_tile_floor\\rock_tile_floor_diff_4k.jpg",
+   "normal": "polyhaven\\rock_tile_floor\\rock_tile_floor_nor_gl_4k.jpg",
+   "rough": "polyhaven\\rock_tile_floor\\rock_tile_floor_rough_4k.jpg",
+   "ao": "polyhaven\\rock_tile_floor\\rock_tile_floor_ao_4k.jpg"
+  },
+  "name": "Rock Tile Floor"
+ },
+ "grass_pitch": {
+  "source": "ambientcg",
+  "id": "Grass005",
+  "tile": 4.0,
+  "maps": {
+   "ao": "ambientcg\\Grass005\\Grass005_4K-JPG_AmbientOcclusion.jpg",
+   "color": "ambientcg\\Grass005\\Grass005_4K-JPG_Color.jpg",
+   "normal": "ambientcg\\Grass005\\Grass005_4K-JPG_NormalGL.jpg",
+   "rough": "ambientcg\\Grass005\\Grass005_4K-JPG_Roughness.jpg"
+  },
+  "name": "Grass005"
+ },
+ "carpet": {
+  "source": "ambientcg",
+  "id": "Carpet016",
+  "tile": 1.0,
+  "maps": {
+   "ao": "ambientcg\\Carpet016\\Carpet016_4K-JPG_AmbientOcclusion.jpg",
+   "color": "ambientcg\\Carpet016\\Carpet016_4K-JPG_Color.jpg",
+   "normal": "ambientcg\\Carpet016\\Carpet016_4K-JPG_NormalGL.jpg",
+   "rough": "ambientcg\\Carpet016\\Carpet016_4K-JPG_Roughness.jpg"
+  },
+  "name": "Carpet016"
+ },
+ "fabric": {
+  "source": "ambientcg",
+  "id": "Fabric087",
+  "tile": 1.0,
+  "maps": {
+   "color": "ambientcg\\Fabric087\\Fabric087_4K-JPG_Color.jpg",
+   "normal": "ambientcg\\Fabric087\\Fabric087_4K-JPG_NormalGL.jpg",
+   "opacity": "ambientcg\\Fabric087\\Fabric087_4K-JPG_Opacity.jpg",
+   "rough": "ambientcg\\Fabric087\\Fabric087_4K-JPG_Roughness.jpg"
+  },
+  "name": "Fabric087"
+ },
+ "leather": {
+  "source": "ambientcg",
+  "id": "Leather037",
+  "tile": 0.5,
+  "maps": {
+   "color": "ambientcg\\Leather037\\Leather037_4K-JPG_Color.jpg",
+   "normal": "ambientcg\\Leather037\\Leather037_4K-JPG_NormalGL.jpg",
+   "rough": "ambientcg\\Leather037\\Leather037_4K-JPG_Roughness.jpg"
+  },
+  "name": "Leather037"
+ },
+ "wood_planks": {
+  "source": "ambientcg",
+  "id": "Planks040",
+  "tile": 2.0,
+  "maps": {
+   "ao": "ambientcg\\Planks040\\Planks040_4K-JPG_AmbientOcclusion.jpg",
+   "color": "ambientcg\\Planks040\\Planks040_4K-JPG_Color.jpg",
+   "metal": "ambientcg\\Planks040\\Planks040_4K-JPG_Metalness.jpg",
+   "normal": "ambientcg\\Planks040\\Planks040_4K-JPG_NormalGL.jpg",
+   "rough": "ambientcg\\Planks040\\Planks040_4K-JPG_Roughness.jpg"
+  },
+  "name": "Planks040"
+ },
+ "plastic": {
+  "source": "ambientcg",
+  "id": "Plastic013A",
+  "tile": 0.5,
+  "maps": {
+   "color": "ambientcg\\Plastic013A\\Plastic013A_4K-JPG_Color.jpg",
+   "normal": "ambientcg\\Plastic013A\\Plastic013A_4K-JPG_NormalGL.jpg",
+   "rough": "ambientcg\\Plastic013A\\Plastic013A_4K-JPG_Roughness.jpg"
+  },
+  "name": "Plastic013A"
+ },
+ "gravel": {
+  "source": "ambientcg",
+  "id": "Gravel043",
+  "tile": 2.0,
+  "maps": {
+   "ao": "ambientcg\\Gravel043\\Gravel043_4K-JPG_AmbientOcclusion.jpg",
+   "color": "ambientcg\\Gravel043\\Gravel043_4K-JPG_Color.jpg",
+   "normal": "ambientcg\\Gravel043\\Gravel043_4K-JPG_NormalGL.jpg",
+   "rough": "ambientcg\\Gravel043\\Gravel043_4K-JPG_Roughness.jpg"
+  },
+  "name": "Gravel043"
+ },
+ "painted_metal": {
+  "source": "ambientcg",
+  "id": "PaintedMetal004",
+  "tile": 1.0,
+  "maps": {
+   "color": "ambientcg\\PaintedMetal004\\PaintedMetal004_4K-JPG_Color.jpg",
+   "metal": "ambientcg\\PaintedMetal004\\PaintedMetal004_4K-JPG_Metalness.jpg",
+   "normal": "ambientcg\\PaintedMetal004\\PaintedMetal004_4K-JPG_NormalGL.jpg",
+   "opacity": "ambientcg\\PaintedMetal004\\PaintedMetal004_4K-JPG_Opacity.jpg",
+   "rough": "ambientcg\\PaintedMetal004\\PaintedMetal004_4K-JPG_Roughness.jpg"
+  },
+  "name": "PaintedMetal004"
+ }
+}

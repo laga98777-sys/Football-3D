@@ -1,0 +1,22 @@
+{
+ "sky_overcast": {
+  "id": "kloofendal_48d_partly_cloudy_puresky",
+  "file": "kloofendal_48d_partly_cloudy_puresky_4k.hdr",
+  "name": "Kloofendal 48d Partly Cloudy (Pure Sky)"
+ },
+ "indoor_room": {
+  "id": "brown_photostudio_02",
+  "file": "brown_photostudio_02_4k.hdr",
+  "name": "Brown Photostudio 02"
+ },
+ "sky_sunny": {
+  "id": "kloofendal_43d_clear_puresky",
+  "file": "kloofendal_43d_clear_puresky_4k.hdr",
+  "name": "Kloofendal 43d Clear (Pure Sky)"
+ },
+ "stadium": {
+  "id": "stadium_01",
+  "file": "stadium_01_4k.hdr",
+  "name": "Stadium 01"
+ }
+}
